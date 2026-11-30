@@ -55,7 +55,7 @@
   <rect x="508" y="54" width="226" height="3" rx="1.5" fill="#8b5cf6" />
   <text x="524" y="78" class="mono" font-size="10" letter-spacing="1.2" fill="#71717a">REPOS &amp; REPUTATION</text>
   <text x="524" y="114" class="sans" font-size="30" font-weight="800" fill="#f8fafc">8 <tspan font-size="14" font-weight="600" fill="#8b5cf6">REPOS</tspan></text>
-  <text x="524" y="134" class="mono" font-size="10" fill="#a1a1aa">2 stars • 1 followers</text>
+  <text x="524" y="134" class="mono" font-size="10" fill="#a1a1aa">3 stars • 1 followers</text>
 
   <!-- KPI 4 -->
   <rect x="750" y="54" width="226" height="92" rx="10" fill="#13141c" stroke="#232430" stroke-width="1" />
