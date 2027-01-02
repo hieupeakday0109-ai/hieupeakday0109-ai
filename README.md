@@ -3,7 +3,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/banner.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-    <img src="./assets/banner.svg" alt="HieuPeak Obsidian Titanium Masthead" width="100%" />
+    <img src="./assets/banner.svg" alt="H4se0z Obsidian Titanium Masthead" width="100%" />
   </picture>
 </div>
 
@@ -63,11 +63,11 @@
 <div align="center">
   <p><b>✦ NETWORK NEXUS // DIRECT COMMS ✦</b></p>
 
-  <a href="https://guns.lol/hieupeak" target="_blank">
+  <a href="https://bananabio.link/h4se0z" target="_blank">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/badges/guns.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/badges/guns-light.svg" />
-      <img src="./assets/badges/guns.svg" alt="Guns.lol: hieupeak" height="32" />
+      <img src="./assets/badges/guns.svg" alt="bananabio.link: h4se0z" height="32" />
     </picture>
   </a>
   &nbsp;
